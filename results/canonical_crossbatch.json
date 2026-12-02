@@ -1,0 +1,32 @@
+{
+  "batch1": {
+    "n": 240,
+    "indist_full": 0.947,
+    "indist_probe": 0.925
+  },
+  "batch2": {
+    "n": 240,
+    "indist_full": 0.958,
+    "indist_probe": 0.887
+  },
+  "batch1->batch2": {
+    "n_train": 240,
+    "n_test": 240,
+    "full": 0.118,
+    "probe": 0.245,
+    "ci": [
+      0.115,
+      0.12
+    ]
+  },
+  "batch2->batch1": {
+    "n_train": 240,
+    "n_test": 240,
+    "full": 0.199,
+    "probe": 0.182,
+    "ci": [
+      0.171,
+      0.23
+    ]
+  }
+}

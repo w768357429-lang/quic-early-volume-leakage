@@ -1,0 +1,18 @@
+{
+  "original": {
+    "n": 240,
+    "n_groups": 20,
+    "instance_cv": 0.895,
+    "instance_std": 0.013,
+    "repeat_grouped_cv": 0.92,
+    "repeat_grouped_std": 0.016
+  },
+  "equal": {
+    "n": 240,
+    "n_groups": 20,
+    "instance_cv": 0.643,
+    "instance_std": 0.045,
+    "repeat_grouped_cv": 0.619,
+    "repeat_grouped_std": 0.028
+  }
+}

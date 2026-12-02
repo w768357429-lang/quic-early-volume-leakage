@@ -1,0 +1,154 @@
+{
+  "t2_n10": {
+    "leaked|LR": {
+      "full": 0.653,
+      "full_std": 0.04,
+      "vol": 0.64,
+      "vol_std": 0.018,
+      "n": 239
+    },
+    "leaked|RF": {
+      "full": 0.752,
+      "full_std": 0.065,
+      "vol": 0.773,
+      "vol_std": 0.057,
+      "n": 239
+    },
+    "leaked|LGB": {
+      "full": 0.715,
+      "full_std": 0.051,
+      "vol": 0.742,
+      "vol_std": 0.031,
+      "n": 239
+    },
+    "controlled|LR": {
+      "full": 0.236,
+      "full_std": 0.04,
+      "vol": 0.197,
+      "vol_std": 0.036,
+      "n": 360
+    },
+    "controlled|RF": {
+      "full": 0.263,
+      "full_std": 0.037,
+      "vol": 0.212,
+      "vol_std": 0.014,
+      "n": 360
+    },
+    "controlled|LGB": {
+      "full": 0.239,
+      "full_std": 0.03,
+      "vol": 0.244,
+      "vol_std": 0.041,
+      "n": 360
+    }
+  },
+  "t4_perclass": {
+    "bulk": {
+      "P": 1.0,
+      "R": 0.912,
+      "F1": 0.954
+    },
+    "interactive": {
+      "P": 0.98,
+      "R": 1.0,
+      "F1": 0.99
+    },
+    "video": {
+      "P": 0.926,
+      "R": 0.938,
+      "F1": 0.932
+    },
+    "web": {
+      "P": 0.923,
+      "R": 0.96,
+      "F1": 0.941
+    }
+  },
+  "t5_cm": {
+    "labels": [
+      "bulk",
+      "interactive",
+      "video",
+      "web"
+    ],
+    "matrix": [
+      [
+        73,
+        0,
+        4,
+        3
+      ],
+      [
+        0,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        75,
+        5
+      ],
+      [
+        0,
+        2,
+        2,
+        96
+      ]
+    ]
+  },
+  "indist_n200": {
+    "f1": 0.954,
+    "std": 0.006,
+    "n": 360
+  },
+  "t6_ablation": {
+    "handshake": {
+      "f1": 0.198,
+      "std": 0.027
+    },
+    "size": {
+      "f1": 0.93,
+      "std": 0.016
+    },
+    "timing": {
+      "f1": 0.698,
+      "std": 0.053
+    },
+    "all early": {
+      "f1": 0.954,
+      "std": 0.006
+    },
+    "volume-only": {
+      "f1": 0.935,
+      "std": 0.007
+    }
+  },
+  "t7_cross": {
+    "baseline->delay|LR": 0.17,
+    "baseline->delay|RF": 0.26,
+    "baseline->delay|LGB": 0.285,
+    "baseline->limited|LR": 0.925,
+    "baseline->limited|RF": 0.962,
+    "baseline->limited|LGB": 0.926
+  },
+  "t9_loco": {
+    "pooled": 0.654,
+    "per_cell": {
+      "bulk|baseline": 0.467,
+      "bulk|delay": 0.111,
+      "bulk|limited": 0.474,
+      "interactive|baseline": 1.0,
+      "interactive|delay": 0.0,
+      "interactive|limited": 1.0,
+      "video|baseline": 0.494,
+      "video|delay": 0.0,
+      "video|limited": 0.487,
+      "web|baseline": 0.481,
+      "web|delay": 0.0,
+      "web|limited": 0.474
+    }
+  }
+}

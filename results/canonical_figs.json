@@ -1,0 +1,48 @@
+{
+  "_comment": "Numbers that figures plot; kept here so figure arrays can be verified against the analysis.",
+  "rf_in_distribution_by_condition": {
+    "baseline": 0.987,
+    "delay": 0.859,
+    "limited": 0.937
+  },
+  "fig_cnn": {
+    "conditions": [
+      "in-distribution",
+      "30 ms delay",
+      "10 Mbps shaping"
+    ],
+    "rf": [
+      0.954,
+      0.26,
+      0.962
+    ],
+    "cnn": [
+      0.991,
+      0.333,
+      0.975
+    ]
+  },
+  "fig_ablation": {
+    "labels": [
+      "handshake",
+      "timing",
+      "size",
+      "all early",
+      "candidate R"
+    ],
+    "means": [
+      0.198,
+      0.698,
+      0.93,
+      0.954,
+      0.523
+    ],
+    "stds": [
+      0.027,
+      0.053,
+      0.016,
+      0.006,
+      0.043
+    ]
+  }
+}

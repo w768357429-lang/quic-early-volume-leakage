@@ -1,0 +1,45 @@
+{
+  "indist": {
+    "baseline": 0.987,
+    "delay": 0.86,
+    "limited": 0.949
+  },
+  "pairs": {
+    "baseline->delay": {
+      "no_adapt": 0.26,
+      "per_domain_std": 0.648,
+      "coral": 0.646,
+      "in_dist": 0.86
+    },
+    "baseline->limited": {
+      "no_adapt": 0.962,
+      "per_domain_std": 0.962,
+      "coral": 0.926,
+      "in_dist": 0.949
+    },
+    "delay->baseline": {
+      "no_adapt": 0.125,
+      "per_domain_std": 0.661,
+      "coral": 0.616,
+      "in_dist": 0.987
+    },
+    "delay->limited": {
+      "no_adapt": 0.15,
+      "per_domain_std": 0.616,
+      "coral": 0.402,
+      "in_dist": 0.949
+    },
+    "limited->baseline": {
+      "no_adapt": 0.963,
+      "per_domain_std": 0.969,
+      "coral": 0.924,
+      "in_dist": 0.987
+    },
+    "limited->delay": {
+      "no_adapt": 0.266,
+      "per_domain_std": 0.541,
+      "coral": 0.507,
+      "in_dist": 0.86
+    }
+  }
+}

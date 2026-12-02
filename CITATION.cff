@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use these traces, please cite this repository."
+title: "Early QUIC classification: profile or transfer volume? (artifact)"
+abstract: >-
+  Testbed, packet traces and analysis code for a controlled study of transfer-volume
+  leakage in early QUIC application classification, including a kernel-level
+  tc netem cross-check.
+authors:
+  - family-names: Wu
+    given-names: Junyi
+    email: wujunyi@jjput.edu.cn
+    affiliation: "School of Information Engineering, Jiujiang Polytechnic University of Science and Technology, Jiujiang 332020, China"
+  - family-names: Hou
+    given-names: Chengqi
+    email: houchengqi@stu.scu.edu.cn
+    affiliation: "School of Cyber Science and Engineering, Sichuan University, Chengdu 610000, China"
+  - family-names: Chen
+    given-names: Jiayang
+    email: i26042441@student.newinti.edu.my
+    affiliation: "Faculty of Business and Communication, INTI International University, Putra Nilai 71800, Malaysia"
+  - family-names: Liu
+    given-names: Tianshun
+    email: liutianshun8476@126.com
+    affiliation: "Yongjia County Power Supply Company of State Grid Zhejiang Electric Power Co., Ltd., Wenzhou 325100, China"
+  - family-names: He
+    given-names: Lei
+    email: 854805334@qq.com
+    affiliation: "School of Economics and Management, Lanzhou Jiaotong University, Lanzhou 730070, China"
+  - family-names: Hu
+    given-names: Bingli
+    email: hubingli@jjput.edu.cn
+    affiliation: "School of Economics and Management, Jiujiang Polytechnic University of Science and Technology, Jiujiang 332020, China"
+version: 1.0.0
+date-released: "2026-11-28"
+license: MIT
+keywords:
+  - QUIC
+  - encrypted traffic classification
+  - transfer-volume leakage
+  - network emulation
+  - reproducibility

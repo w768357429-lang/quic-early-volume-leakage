@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "n": 80,
+    "mean_gap_ms": 0.179,
+    "std_gap_ms": 0.052
+  },
+  "delays": [
+    {
+      "delay_ms": 5,
+      "n": 80,
+      "gap_ms": 0.537,
+      "sigma_shift": 6.9,
+      "same_condition_f1": 1.0,
+      "same_condition_sd": 0.0,
+      "cross_condition_f1": 0.416
+    },
+    {
+      "delay_ms": 10,
+      "n": 80,
+      "gap_ms": 0.898,
+      "sigma_shift": 13.8,
+      "same_condition_f1": 0.973,
+      "same_condition_sd": 0.053,
+      "cross_condition_f1": 0.147
+    },
+    {
+      "delay_ms": 20,
+      "n": 80,
+      "gap_ms": 1.616,
+      "sigma_shift": 27.6,
+      "same_condition_f1": 0.961,
+      "same_condition_sd": 0.053,
+      "cross_condition_f1": 0.1
+    },
+    {
+      "delay_ms": 30,
+      "n": 80,
+      "gap_ms": 2.371,
+      "sigma_shift": 42.0,
+      "same_condition_f1": 0.961,
+      "same_condition_sd": 0.053,
+      "cross_condition_f1": 0.1
+    }
+  ],
+  "relay_reference": {
+    "baseline_gap_ms": 1.56,
+    "delay30_gap_ms": 5.07,
+    "sigma_shift": 38.3,
+    "same_condition_f1": 0.954,
+    "cross_condition_f1": 0.26
+  }
+}

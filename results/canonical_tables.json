@@ -1,0 +1,91 @@
+{
+  "t7": {
+    "LR": {
+      "indist": 0.887,
+      "delay": 0.17,
+      "limited": 0.925
+    },
+    "RF": {
+      "indist": 0.954,
+      "delay": 0.26,
+      "limited": 0.962
+    },
+    "LGB": {
+      "indist": 0.943,
+      "delay": 0.285,
+      "limited": 0.926
+    },
+    "R": {
+      "indist": 0.523,
+      "delay": 0.193,
+      "limited": 0.376
+    },
+    "CNN": {
+      "indist": 0.991,
+      "delay": 0.333,
+      "limited": 0.975
+    }
+  },
+  "t8": {
+    "baseline": {
+      "bulk": 1.0,
+      "interactive": 1.0,
+      "video": 0.975,
+      "web": 0.975
+    },
+    "delay": {
+      "bulk": 0.333,
+      "interactive": 0.541,
+      "video": 0.0,
+      "web": 0.167
+    },
+    "limited": {
+      "bulk": 0.947,
+      "interactive": 1.0,
+      "video": 0.95,
+      "web": 0.952
+    }
+  },
+  "t10": {
+    "aioquic_conf": {
+      "full": 0.752,
+      "vol": 0.773
+    },
+    "aioquic_eq": {
+      "full": 0.263,
+      "vol": 0.212
+    },
+    "quicgo_conf": {
+      "full": 0.895,
+      "full_std": 0.013,
+      "vol": 0.917,
+      "vol_std": 0.026,
+      "n": 240
+    },
+    "quicgo_eq": {
+      "full": 0.643,
+      "full_std": 0.045,
+      "vol": 0.616,
+      "vol_std": 0.061,
+      "n": 240
+    }
+  },
+  "t11": {
+    "leaked_n10": {
+      "full_v1": 0.693,
+      "vol_v1": 0.748,
+      "n": 119
+    },
+    "controlled_n10": {
+      "full_v1": 0.306,
+      "vol_v1": 0.196,
+      "n": 240
+    },
+    "controlled_n200": {
+      "indist_v1": 0.947,
+      "loco_v1": 0.685,
+      "delay_v1": 0.264,
+      "n": 240
+    }
+  }
+}

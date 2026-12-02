@@ -1,0 +1,156 @@
+{
+  "n10_v1only": {
+    "leaked|LR": {
+      "full": 0.645,
+      "full_std": 0.054,
+      "vol": 0.656,
+      "vol_std": 0.052
+    },
+    "leaked|RF": {
+      "full": 0.722,
+      "full_std": 0.056,
+      "vol": 0.683,
+      "vol_std": 0.044
+    },
+    "leaked|LGB": {
+      "full": 0.702,
+      "full_std": 0.086,
+      "vol": 0.684,
+      "vol_std": 0.046
+    },
+    "controlled|LR": {
+      "full": 0.235,
+      "full_std": 0.078,
+      "vol": 0.111,
+      "vol_std": 0.021
+    },
+    "controlled|RF": {
+      "full": 0.275,
+      "full_std": 0.049,
+      "vol": 0.196,
+      "vol_std": 0.037
+    },
+    "controlled|LGB": {
+      "full": 0.277,
+      "full_std": 0.053,
+      "vol": 0.225,
+      "vol_std": 0.041
+    }
+  },
+  "perclass_v1only": {
+    "bulk": {
+      "P": 1.0,
+      "R": 0.917,
+      "F1": 0.957
+    },
+    "interactive": {
+      "P": 0.983,
+      "R": 0.983,
+      "F1": 0.983
+    },
+    "video": {
+      "P": 0.949,
+      "R": 0.933,
+      "F1": 0.941
+    },
+    "web": {
+      "P": 0.879,
+      "R": 0.967,
+      "F1": 0.921
+    }
+  },
+  "macro_f1_oof_v1only": 0.95,
+  "ablation_v1only": {
+    "handshake": {
+      "f1": 0.133,
+      "std": 0.029
+    },
+    "size": {
+      "f1": 0.924,
+      "std": 0.044
+    },
+    "timing": {
+      "f1": 0.645,
+      "std": 0.037
+    },
+    "all early": {
+      "f1": 0.951,
+      "std": 0.01
+    },
+    "volume-only": {
+      "f1": 0.925,
+      "std": 0.029
+    }
+  },
+  "cross_condition_v1only": {
+    "baseline->delay": {
+      "f1": 0.265,
+      "ci": [
+        0.18,
+        0.342
+      ],
+      "n_train": 80,
+      "n_test": 80
+    },
+    "baseline->limited": {
+      "f1": 0.962,
+      "ci": [
+        0.923,
+        1.0
+      ],
+      "n_train": 80,
+      "n_test": 80
+    }
+  },
+  "leave_one_cell_out_v1only": {
+    "pooled": 0.687,
+    "ci": [
+      0.664,
+      0.711
+    ],
+    "per_cell": {
+      "bulk|baseline": 1.0,
+      "bulk|delay": 0.111,
+      "bulk|limited": 0.474,
+      "interactive|baseline": 1.0,
+      "interactive|delay": 0.032,
+      "interactive|limited": 1.0,
+      "video|baseline": 1.0,
+      "video|delay": 0.061,
+      "video|limited": 0.487,
+      "web|baseline": 0.487,
+      "web|delay": 0.0,
+      "web|limited": 1.0
+    }
+  },
+  "in_dist_ci_v1only": {
+    "f1": 0.95,
+    "ci": [
+      0.93,
+      0.971
+    ]
+  },
+  "lossy_transfer_v1only": {
+    "baseline->delay": {
+      "f1": 0.368,
+      "ci": [
+        0.353,
+        0.375
+      ]
+    },
+    "baseline->limited": {
+      "f1": 0.975,
+      "ci": [
+        0.923,
+        1.0
+      ]
+    },
+    "baseline->lossy": {
+      "f1": 0.566,
+      "ci": [
+        0.497,
+        0.63
+      ]
+    }
+  }
+}
