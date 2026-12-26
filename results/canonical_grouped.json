@@ -1,0 +1,26 @@
+{
+  "controlled_N200": {
+    "n": 360,
+    "instance_cv": 0.954,
+    "instance_std": 0.006,
+    "repeat_grouped_cv": 0.951,
+    "repeat_grouped_std": 0.026,
+    "leave_one_cell_out": 0.654,
+    "grouped_boot_ci_instance": [
+      0.937,
+      0.971
+    ],
+    "n_repeat_groups": 20
+  },
+  "second_impl_N10": {
+    "n": 480,
+    "instance_cv": 0.675,
+    "instance_std": 0.038,
+    "repeat_grouped_cv": 0.695,
+    "repeat_grouped_std": 0.03,
+    "grouped_boot_ci_instance": [
+      0.643,
+      0.707
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "all versions": {
+    "delay": 0.459,
+    "limited": 0.962,
+    "lossy": 0.591
+  },
+  "v1 only": {
+    "delay": 0.368,
+    "limited": 0.975,
+    "lossy": 0.617
+  }
+}

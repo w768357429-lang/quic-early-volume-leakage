@@ -1,0 +1,7 @@
+Setting,v1-only,full set
+"leaked, full features (N = 10)",0.693,0.752
+"leaked, volume-only (N = 10)",0.748,0.773
+"controlled, full features (N = 10)",0.306,0.263
+"controlled, volume-only (N = 10)",0.196,0.212
+"controlled, in-distribution (N = 200)","0.946 [0.922, 0.967]",0.954
+leave one cell out (N = 200),"0.685 [0.37, 0.89]","0.654 [0.33, 0.87]"

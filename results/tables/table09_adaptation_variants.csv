@@ -1,0 +1,6 @@
+Variant,F1,Change
+no adaptation,0.260,-
+per-domain standardization,0.648,+0.388
+CORAL covariance alignment,0.646,+0.386
+size-only feature subset,0.307,+0.047
+training with the limited condition added,0.218,-0.042

@@ -1,0 +1,36 @@
+{
+  "datagrams": {
+    "1x": {
+      "bulk": 2237,
+      "interactive": 2352,
+      "video": 2235,
+      "web": 2245
+    },
+    "0.5x": {
+      "bulk": 1039,
+      "interactive": 1088,
+      "video": 839,
+      "web": 1015
+    },
+    "2x": {
+      "bulk": 4060,
+      "interactive": 4342,
+      "video": 4003,
+      "web": 4049
+    }
+  },
+  "transfer": {
+    "1x": {
+      "full": 1.0,
+      "probe": 0.987
+    },
+    "0.5x": {
+      "full": 0.951,
+      "probe": 0.914
+    },
+    "2x": {
+      "full": 0.951,
+      "probe": 0.938
+    }
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+
+# Unpacked trace directories (re-extract from data/**/traces.tar.gz with code/unpack_traces.py)
+data/**/traces/

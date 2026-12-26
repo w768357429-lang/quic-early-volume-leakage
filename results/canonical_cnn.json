@@ -1,0 +1,24 @@
+{
+  "leaked_N10": {
+    "n": 239,
+    "f1": 0.658,
+    "std": 0.033
+  },
+  "leaked_N200": {
+    "n": 239,
+    "f1": 0.996,
+    "std": 0.008
+  },
+  "controlled_N10": {
+    "n": 360,
+    "f1": 0.182,
+    "std": 0.044
+  },
+  "controlled_N200": {
+    "n": 360,
+    "f1": 0.991,
+    "std": 0.012
+  },
+  "cnn_baseline_to_delay": 0.333,
+  "cnn_baseline_to_limited": 0.975
+}

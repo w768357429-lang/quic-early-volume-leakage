@@ -1,0 +1,4 @@
+Setting,LR,RF,LGB,CNN,R (RF)
+in-distribution,0.887,0.954,0.943,0.991,0.523
+baseline -> delay,0.170,0.260,0.285,0.333,0.193
+baseline -> limited,0.925,0.962,0.926,0.975,0.376

@@ -1,0 +1,5 @@
+true \ predicted,web,int.,video,bulk
+web,96,2,2,0
+interactive,0,100,0,0
+video,5,0,75,0
+bulk,3,0,4,73

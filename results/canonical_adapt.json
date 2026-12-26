@@ -1,0 +1,11 @@
+{
+  "no_adaptation": 0.26,
+  "per_flow_gap": 0.242,
+  "ttn_corrected": 0.648,
+  "ttn_single_map": 0.26,
+  "size_only": 0.307,
+  "plus_limited": 0.218,
+  "coral": 0.646,
+  "control_disjoint": 0.975,
+  "control_disjoint_coral": 0.962
+}

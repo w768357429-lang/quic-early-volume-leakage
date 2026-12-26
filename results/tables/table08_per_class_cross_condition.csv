@@ -1,0 +1,5 @@
+Class,baseline (5-fold),30 ms delay,10 Mbps
+web,0.975,0.167,0.952
+interactive,1.000,0.541,1.000
+video,0.975,0.000,0.950
+bulk,1.000,0.333,0.947

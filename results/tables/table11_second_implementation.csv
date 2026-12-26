@@ -1,0 +1,5 @@
+Implementation,Volume condition,Full,Volume-only,Gap
+aioquic (echo),confounded,0.752,0.773,-0.021
+aioquic (echo),equalized,0.263,0.212,+0.051
+quic-go (HTTP/3),confounded,0.895,0.917,-0.022
+quic-go (HTTP/3),equalized,0.643,0.616,+0.027

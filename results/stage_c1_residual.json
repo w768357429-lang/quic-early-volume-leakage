@@ -1,0 +1,62 @@
+{
+  "leaked_N10": {
+    "n": 239,
+    "baseline": {
+      "f1": 0.734,
+      "std": 0.052
+    },
+    "residualized": {
+      "f1": 0.758,
+      "std": 0.058
+    },
+    "placebo": {
+      "f1": 0.739,
+      "std": 0.022
+    }
+  },
+  "leaked_N200": {
+    "n": 239,
+    "baseline": {
+      "f1": 0.941,
+      "std": 0.042
+    },
+    "residualized": {
+      "f1": 0.937,
+      "std": 0.035
+    },
+    "placebo": {
+      "f1": 0.949,
+      "std": 0.042
+    }
+  },
+  "controlled_N10": {
+    "n": 360,
+    "baseline": {
+      "f1": 0.259,
+      "std": 0.033
+    },
+    "residualized": {
+      "f1": 0.278,
+      "std": 0.034
+    },
+    "placebo": {
+      "f1": 0.278,
+      "std": 0.056
+    }
+  },
+  "controlled_N200": {
+    "n": 360,
+    "baseline": {
+      "f1": 0.954,
+      "std": 0.006
+    },
+    "residualized": {
+      "f1": 0.942,
+      "std": 0.023
+    },
+    "placebo": {
+      "f1": 0.931,
+      "std": 0.024
+    }
+  }
+}

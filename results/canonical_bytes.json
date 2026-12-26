@@ -1,0 +1,29 @@
+{
+  "controlled": {
+    "n": 360,
+    "mean_bytes": 2174797,
+    "mean_MiB": 2.074,
+    "min_MiB": 2.066,
+    "max_MiB": 2.16,
+    "per_class_mean_MiB": {
+      "bulk": 2.071,
+      "interactive": 2.078,
+      "video": 2.07,
+      "web": 2.075
+    }
+  },
+  "leaked": {
+    "n": 239,
+    "mean_bytes": 1361602,
+    "mean_MiB": 1.299,
+    "min_MiB": 0.008,
+    "max_MiB": 3.955,
+    "per_class_mean_MiB": {
+      "bulk": 3.94,
+      "interactive": 0.009,
+      "video": 1.186,
+      "web": 0.037
+    }
+  },
+  "_note": "Total datagram bytes per flow (headers included), three conditions pooled."
+}

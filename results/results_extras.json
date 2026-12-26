@@ -1,0 +1,82 @@
+{
+  "volume_only": {
+    "leaked_early_full": {
+      "pooled": 0.759,
+      "fold_mean": 0.757,
+      "fold_sd": 0.037,
+      "n_folds": 5
+    },
+    "leaked_volume_only": {
+      "pooled": 0.732,
+      "fold_mean": 0.73,
+      "fold_sd": 0.05,
+      "n_folds": 5
+    },
+    "controlled_volume_only": {
+      "pooled": 0.237,
+      "fold_mean": 0.216,
+      "fold_sd": 0.02,
+      "n_folds": 5
+    }
+  },
+  "permutation": {
+    "observed": 0.957,
+    "perm_mean": 0.247,
+    "perm_p95": 0.288,
+    "perm_max": 0.315,
+    "n_perm": 100
+  },
+  "ablation": {
+    "handshake": {
+      "f1": 0.198,
+      "sd": 0.027,
+      "p_raw": 2.2926603555063524e-07,
+      "p_holm": 9.17064142202541e-07
+    },
+    "timing": {
+      "f1": 0.688,
+      "sd": 0.051,
+      "p_raw": 0.00034726730057724436,
+      "p_holm": 0.0006945346011544887
+    },
+    "size": {
+      "f1": 0.93,
+      "sd": 0.016,
+      "p_raw": 0.07566304079542854,
+      "p_holm": 0.07566304079542854
+    },
+    "candidate robust": {
+      "f1": 0.528,
+      "sd": 0.044,
+      "p_raw": 2.5912518398825106e-05,
+      "p_holm": 7.773755519647532e-05
+    },
+    "all early": {
+      "f1": 0.957,
+      "sd": 0.009,
+      "p_raw": null,
+      "p_holm": null
+    }
+  },
+  "cv_variants": {
+    "instance_level": {
+      "pooled": 0.957,
+      "fold_mean": 0.957,
+      "fold_sd": 0.009,
+      "n_folds": 5
+    },
+    "repeat_grouped": {
+      "pooled": 0.954,
+      "fold_mean": 0.953,
+      "fold_sd": 0.039,
+      "n_folds": 20
+    },
+    "leave_one_cell_out": {
+      "pooled": 0.657,
+      "fold_mean": 0.417,
+      "fold_sd": 0.33,
+      "n_folds": 12
+    },
+    "n_cells": 12
+  }
+}
